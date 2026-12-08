@@ -1,0 +1,90 @@
+# Stream Deck Mega Pack: OBS, vMix, Resolume, DaVinci Resolve, ATEM and Mac plug-ins + icon packs
+
+**Every Stream Deck plug-in and icon pack I make, in one download for US$5 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve, Blackmagic ATEM and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL, Stream Deck + or Bitfocus Companion. Windows and macOS. No subscription.
+
+**[Get the Stream Deck Mega Pack · $5 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629)** · [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
+
+![Stream Deck Mega Pack: keys from Cipher OBS, Relay vMix, Prism Resolume, Peach Cut and Orbit Desk](images/plugins-keys.png)
+
+## What's in the Mega Pack
+
+| Product | What it does | Premium in the pack | Free version |
+| --- | --- | --- | --- |
+| **Cipher OBS** | Stream Deck plugin for OBS Studio: preview/program scenes, stream, record, mute, sources, replays, virtual camera (OBS WebSocket 5) | 120 key presets, 60 animated | 20 keys |
+| **Relay vMix** | Stream Deck plugin for vMix: preview/program inputs, cut and fade, overlays 1-4, input and master audio, streaming and recording (vMix Web API) | 120 key presets, 60 animated | 20 keys |
+| **Prism Resolume** | Stream Deck plugin for Resolume Arena and Avenue: trigger clips and columns, select and clear layers, save the composition (REST API) | 120 key presets, 60 animated | 20 keys |
+| **Peach Cut** | Stream Deck plugin for DaVinci Resolve: playback, marks, blade, ripple delete, edits, color nodes, Fairlight and render queue | 120 key presets, 60 animated | 20 keys |
+| **Orbit Desk** | Stream Deck app launcher for Windows and Mac: apps, folders, websites, shortcuts, windows and media keys | 120 key presets, 60 animated | 20 keys |
+| **Broadcast Desk + Aurora Live** | Two OBS control plug-ins with dial support for Stream Deck + and XL layouts | Both styles, 57 actions each | Broadcast Desk |
+| **Porcelain + Meridian** | Mac control plug-ins: windows, desktops, apps, Shortcuts, music, timers and live system gauges | Both styles, 64 actions each | Porcelain |
+| **On Air Control: OBS** | Broadcast-glass Stream Deck icons for OBS Studio streamers | 120 keys, 60 animated | 20 keys |
+| **On Air Control: vMix** | Studio-hardware Stream Deck icons for vMix live production | 120 keys, 60 animated | 20 keys |
+| **On Air Control: ATEM** | Backlit switcher-panel icons for Blackmagic ATEM | 120 keys, 60 animated | 20 keys |
+| **On Air Control: Resolume** | Neon Stream Deck icons for Resolume Arena VJs | 120 keys, 60 animated | 20 keys |
+| **North Pole Control** | Christmas Stream Deck icons for holiday streams | 120 keys, 60 animated | 20 keys |
+
+That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream Deck keys for $5.
+
+## Stream Deck plug-ins for OBS, vMix, Resolume and DaVinci Resolve
+
+| | |
+| --- | --- |
+| ![Cipher OBS Stream Deck plugin for OBS Studio](images/cipher-obs.png) | ![Relay vMix Stream Deck plugin for vMix](images/relay-vmix.png) |
+| ![Prism Resolume Stream Deck plugin for Resolume Arena](images/prism-resolume.png) | ![Peach Cut Stream Deck plugin for DaVinci Resolve](images/peach-cut.png) |
+| ![Orbit Desk Stream Deck app launcher](images/orbit-desk.png) | ![Broadcast Desk OBS Stream Deck plugin](images/broadcast-desk.png) |
+| ![Aurora Live OBS Stream Deck plugin](images/aurora-live.png) | ![Porcelain Mac Stream Deck plugin](images/porcelain.png) |
+
+## Stream Deck icon packs for OBS, vMix, ATEM, Resolume and Christmas
+
+| | |
+| --- | --- |
+| ![On Air Control OBS Stream Deck icons](images/on-air-obs.png) | ![On Air Control vMix Stream Deck icons](images/on-air-vmix.png) |
+| ![On Air Control ATEM Stream Deck icons](images/on-air-atem.png) | ![On Air Control Resolume Stream Deck icons](images/on-air-resolume.png) |
+
+![Animated OBS go-live key](images/oa-obs.gif) ![Animated vMix program key](images/oa-vmix.gif) ![Animated ATEM program key](images/oa-atem.gif) ![Animated Resolume key](images/oa-resolume.gif) ![Animated Christmas Santa key](images/np-santa.gif)
+
+## Buy and download
+
+1. **[Pay $5 once on GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629)** with a personal GitHub account.
+2. After payment verification you get a read-only invitation to the private download repository. Accept it at [github.com/notifications](https://github.com/notifications).
+3. Download all 14 ZIPs from its latest release and check them against `SHA256SUMS.txt`.
+
+
+## Try it free first
+
+The [latest release](../../releases/latest) has every free version: the five 20-key Lite plug-ins, Broadcast Desk, Porcelain, and the 20-key starters of all five icon packs.
+
+## Requirements
+
+- Stream Deck app 6.5+ (Stream Deck 7.1+ for the five Premium plug-ins), Windows 10+ or macOS 13+.
+- Cipher OBS, Broadcast Desk and Aurora Live: OBS Studio 28+ with the WebSocket server enabled.
+- Relay vMix: vMix with the Web API. Prism Resolume: Resolume Arena or Avenue with the REST webserver. Peach Cut: DaVinci Resolve.
+- Porcelain and Meridian are Mac only (macOS 13+). Dial features need a Stream Deck +.
+- Icon packs: any Stream Deck model or Bitfocus Companion (72 px set included).
+
+Plug-ins are early access. Rehearse with a spare Stream Deck profile before a live show.
+
+## FAQ
+
+### What is the best Stream Deck plugin for OBS Studio?
+Cipher OBS switches preview and program scenes, starts streaming and recording, mutes audio, toggles sources and saves replays through OBS WebSocket 5. Broadcast Desk and Aurora Live add dial control on Stream Deck +. All three are in the pack.
+
+### Does it work with vMix and Blackmagic ATEM?
+Yes. Relay vMix controls vMix inputs, transitions, overlays and audio. On Air Control has dedicated key designs for vMix and ATEM switchers.
+
+### Can I control Resolume Arena or DaVinci Resolve with a Stream Deck?
+Yes. Prism Resolume triggers clips, columns and layers through the Resolume REST API. Peach Cut sends DaVinci Resolve editing, color and Fairlight shortcuts.
+
+### Is it a subscription?
+No. $5 once, no renewals.
+
+### Windows or Mac?
+Both. Only Porcelain and Meridian are Mac-only.
+
+## More tools for live production
+
+[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds)
+
+---
+
+Independent products by Srdjan Kotarlic. Not affiliated with or endorsed by Elgato/Corsair, the OBS Project, vMix, Resolume, Blackmagic Design or Bitfocus.
