@@ -51,6 +51,8 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 2. After payment verification you get a read-only invitation to the private download repository. Accept it at [github.com/notifications](https://github.com/notifications).
 3. Download all 14 ZIPs from its latest release and check them against `SHA256SUMS.txt`.
 
+No GitHub account? [Buy the same Mega Pack on Gumroad for $5](https://kotagimna.gumroad.com/l/stream-deck-mega-pack) and download all 14 files right after payment.
+
 
 ## Try it free first
 
