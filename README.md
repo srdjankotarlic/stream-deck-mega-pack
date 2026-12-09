@@ -87,7 +87,7 @@ Both. Only Porcelain and Meridian are Mac-only.
 
 ## More tools for live production
 
-[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds)
+[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds) · [StageDeck](https://github.com/srdjankotarlic/stagedeck) (free PowerPoint and PDF cue desk, Stream Deck XL ready)
 
 ---
 
