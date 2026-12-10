@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stream Deck Plugin for vMix – Inputs, Cut & Fade, Overlays, Audio | Free version</title>
+<meta name="author" content="Srdjan Kotarlic">
+<meta name="description" content="Control vMix from a Stream Deck: preview and program inputs 1-16, cut and fade, overlay channels 1-4, input and master audio, streaming, recording and fade to black. Free 20-key version.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/stream-deck-mega-pack/vmix/">
+<meta property="og:type" content="product"><meta property="og:title" content="Stream Deck plugin and icons for vMix">
+<meta property="og:description" content="Control vMix from a Stream Deck: preview and program inputs 1-16, cut and fade, overlay channels 1-4, input and master audio, streaming, recording and fade to black. Free 20-key version.">
+<meta property="og:url" content="https://srdjankotarlic.github.io/stream-deck-mega-pack/vmix/"><meta property="og:image" content="https://srdjankotarlic.github.io/stream-deck-mega-pack/images/relay-vmix.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Relay vMix", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10+, macOS 13+", "description": "Control vMix from a Stream Deck: preview and program inputs 1-16, cut and fade, overlay channels 1-4, input and master audio, streaming, recording and fade to black. Free 20-key version.", "image": "https://srdjankotarlic.github.io/stream-deck-mega-pack/images/relay-vmix.png", "url": "https://srdjankotarlic.github.io/stream-deck-mega-pack/vmix/", "author": {"@type": "Person", "name": "Srdjan Kotarlic", "url": "https://srdjankotarlic.github.io/"}, "offers": [{"@type": "Offer", "name": "Free version", "price": "0", "priceCurrency": "USD", "url": "https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest"}, {"@type": "Offer", "name": "Stream Deck Mega Pack (all Premium plug-ins and icon packs)", "price": "5.00", "priceCurrency": "USD", "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629", "availability": "https://schema.org/InStock"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stream Deck Mega Pack", "item": "https://srdjankotarlic.github.io/stream-deck-mega-pack/"}, {"@type": "ListItem", "position": 2, "name": "vMix", "item": "https://srdjankotarlic.github.io/stream-deck-mega-pack/vmix/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I control vMix with a Stream Deck?", "acceptedAnswer": {"@type": "Answer", "text": "Enable the vMix Web Controller, install Relay vMix, drag an action onto a key and enter the vMix address, port and input number in the key settings."}}, {"@type": "Question", "name": "Can I put an input on an overlay channel from the Stream Deck?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Relay vMix has actions for overlay channels 1 to 4, including keys that take each overlay out, so lower thirds and stingers are one press away."}}, {"@type": "Question", "name": "Does it control vMix audio?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mute or enable master audio, switch audio on or off for an input, and set per-input volume."}}, {"@type": "Question", "name": "Can the Stream Deck be on a different computer than vMix?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Relay vMix sends commands to the vMix Web API over the network, so any computer on the same trusted network can run the Stream Deck."}}, {"@type": "Question", "name": "Does Relay vMix run on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "The Stream Deck plug-in runs on Windows and macOS. vMix itself runs on Windows, so a Mac can control a vMix PC over the network."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;background:#0b1622;color:#e8f1f7;line-height:1.55}
+main{max-width:1040px;margin:0 auto;padding:40px 22px}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 14px}h2{margin-top:48px;font-size:28px}
+.lead{font-size:20px;color:#a9c8d8;max-width:820px}
+.cta{display:inline-block;background:#f5c542;color:#231a02;font-weight:800;padding:14px 26px;border-radius:12px;text-decoration:none;font-size:20px;margin:18px 12px 8px 0}
+.ghost{display:inline-block;color:#46d0ee;font-weight:700;text-decoration:none;margin-right:16px}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid #213547;background:#05090e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:#122434;border:1px solid #213547;border-radius:14px;padding:16px}
+.card h3{margin:10px 0 4px}.card p{margin:0;color:#a9c8d8;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #213547;padding:9px;text-align:left;vertical-align:top}
+a{color:#46d0ee}footer{color:#7f9aab;font-size:13px;margin-top:50px}
+
+.crumbs{font-size:14px;color:#7f9aab}.crumbs a{color:#7f9aab}ul.acts li{margin:4px 0}.note{background:#122434;border:1px solid #213547;border-radius:12px;padding:12px 16px;color:#a9c8d8;font-size:15px}nav.soft{display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0 0}nav.soft a{font-weight:700;text-decoration:none}</style></head><body><main>
+<p class="crumbs"><a href="../">Stream Deck Mega Pack</a> › vMix</p>
+<h1>Stream Deck plugin and icons for vMix</h1>
+<p class="lead">Relay vMix puts vMix switching on Stream Deck keys: preview and program inputs, cut and fade, overlay channels, playback, audio, streaming and recording. It talks to the vMix Web Controller, so the Stream Deck can sit on the vMix computer or on another one in the same network.</p>
+<p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">By <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, independent developer of live-production tools</p>
+<a class="cta" href="https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest">Download the free version</a><a class="ghost" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629">Get everything in the Mega Pack · $5 once</a><a class="ghost" href="https://kotagimna.gumroad.com/l/stream-deck-mega-pack">Buy on Gumroad</a>
+<p><img src="../images/relay-vmix.png" alt="Relay vMix Stream Deck keys for vMix inputs, overlays and transitions" loading="eager"></p>
+<h2>What Relay vMix can do</h2>
+<p>The Premium edition has 120 actions in amber, vintage-switcher style keys:</p><ul class="acts"><li><strong>Switching:</strong> Cut to Preview, Fade to Preview, Select Preview Input, Select Program Input, Fade To Black, Read Switcher Status, and Preview Input and Program Input keys for inputs 1 to 16.</li><li><strong>Overlays:</strong> Put Input on Overlay 1 or 2, Take Overlay 1 to 4 Out, and direct Overlay 1 to 4 keys for inputs 1 to 3.</li><li><strong>Playback and audio:</strong> Play, Pause and Restart Selected Input, Enable or Disable Input Audio, Mute or Enable Master Audio, and per-input Play, Pause, Restart, Audio On, Audio Off and Volume for inputs 1 to 8.</li><li><strong>Output:</strong> Start and Stop Streaming, Start and Stop Recording, Read Streaming and Recording Status, Fullscreen On and Off, Read Input Count.</li></ul>
+<h2>On Air Control: vMix icon pack</h2>
+<p>On Air Control: vMix is a 120-key icon pack (60 animated) styled like studio hardware, for program, preview, overlay, replay and audio buttons. Use the icons with Relay vMix, with the vMix shortcuts you already have, or with Bitfocus Companion (72 px set included).</p>
+<h2>How to connect a Stream Deck to vMix</h2>
+<ol><li>In vMix open <strong>Settings › Web Controller</strong>, enable it and note the port (8088 by default).</li><li>Install Relay vMix by double-clicking its <code>.streamDeckPlugin</code> file.</li><li>Drag an action onto a key and enter the vMix computer's address, port and the input number or name.</li><li>Test it in a scratch preset before the show. Use a trusted local network: the Web Controller has no password by default.</li></ol>
+<h2>Free version and Mega Pack</h2>
+<p>The free Relay vMix Lite has 20 keys (10 animated), and On Air Control: vMix has a free 20-key starter. The <a href="https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest">free versions</a> are on GitHub with SHA-256 checksums. The <a href="../">Stream Deck Mega Pack</a> has every Premium plug-in and icon pack (OBS, vMix, Resolume, DaVinci Resolve, ATEM, Christmas and desktop control) for <strong>$5 once</strong>, no subscription. Pay on <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629">GitHub Sponsors</a> or <a href="https://kotagimna.gumroad.com/l/stream-deck-mega-pack">Gumroad</a>.</p>
+<p class="note">Early access: test every key in a spare Stream Deck profile before a live show. Report problems through <a href="https://github.com/srdjankotarlic/stream-deck-mega-pack/issues">GitHub Issues</a> with your operating system, Stream Deck version and the action name.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I control vMix with a Stream Deck?</h3>
+<p>Enable the vMix Web Controller, install Relay vMix, drag an action onto a key and enter the vMix address, port and input number in the key settings.</p>
+<h3>Can I put an input on an overlay channel from the Stream Deck?</h3>
+<p>Yes. Relay vMix has actions for overlay channels 1 to 4, including keys that take each overlay out, so lower thirds and stingers are one press away.</p>
+<h3>Does it control vMix audio?</h3>
+<p>Yes. Mute or enable master audio, switch audio on or off for an input, and set per-input volume.</p>
+<h3>Can the Stream Deck be on a different computer than vMix?</h3>
+<p>Yes. Relay vMix sends commands to the vMix Web API over the network, so any computer on the same trusted network can run the Stream Deck.</p>
+<h3>Does Relay vMix run on Mac?</h3>
+<p>The Stream Deck plug-in runs on Windows and macOS. vMix itself runs on Windows, so a Mac can control a vMix PC over the network.</p>
+<h2>Stream Deck pages for other software</h2>
+<nav class="soft"><a href="../obs/">OBS Studio</a> <a href="../resolume/">Resolume</a> <a href="../davinci-resolve/">DaVinci Resolve</a> <a href="../atem/">Blackmagic ATEM</a> <a href="../christmas/">Christmas icons</a> <a href="../productivity/">Productivity &amp; Mac</a></nav>
+<h2>More tools for live production</h2><p><a href="https://srdjankotarlic.github.io/protimer/">ProTimer</a> (stage timer with Stream Deck XL control) · <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">PPTBridge SK</a> (PowerPoint and PDF slides in OBS) · <a href="https://srdjankotarlic.github.io/protimer/kyron-studio/">Kyron Studio</a> (news tickers and lower thirds) · <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a> (free PowerPoint and PDF cue desk)</p>
+<footer>Independent products by <a href="https://srdjankotarlic.github.io/">Srdjan Kotarlic</a>. Not affiliated with or endorsed by StudioCoast (vMix). Stream Deck is a trademark of Corsair/Elgato; this is not an official Elgato product.</footer>
+</main></body></html>
