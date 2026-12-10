@@ -2,6 +2,8 @@
 
 **Every Stream Deck plug-in and icon pack I make, in one download for US$5 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve, Blackmagic ATEM and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL, Stream Deck + or Bitfocus Companion. Windows and macOS. No subscription.
 
+By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
+
 **[Get the Stream Deck Mega Pack · $5 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629)** · [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
 
 ![Stream Deck Mega Pack: everything for $5](images/mega-inside.png)
