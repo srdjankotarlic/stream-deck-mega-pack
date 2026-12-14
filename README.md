@@ -52,7 +52,6 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 Choose one store. The pack includes nine plugins and five icon packs.
 
 - **[itch.io · $6 minimum](https://srdjankotarlic.itch.io/stream-deck-plugin-pack)** — Keep the receipt link. Select individual downloads. Extract ZIP files before installation. No GitHub account needed.
-- **[Gumroad · $6](https://kotagimna.gumroad.com/l/stream-deck-mega-pack)** — Choose **View content** and expand **Stream Deck icon packs (5)** or **Stream Deck plugins (9)**. Each folder has its own **Download all** option.
 - **[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** — Use a personal GitHub account. After payment verification, accept the read-only invitation in [notifications](https://github.com/notifications). The private release has 14 ZIPs and `SHA256SUMS.txt`.
 
 
