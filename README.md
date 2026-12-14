@@ -1,10 +1,10 @@
 # Stream Deck Mega Pack: OBS, vMix, Resolume, DaVinci Resolve, ATEM and Mac plug-ins + icon packs
 
-**Every Stream Deck plug-in and icon pack I make, in one download for US$5 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve, Blackmagic ATEM and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL, Stream Deck + or Bitfocus Companion. Windows and macOS. No subscription.
+**Every Stream Deck plug-in and icon pack I make, in one purchase for US$5 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve, Blackmagic ATEM and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL, Stream Deck + or Bitfocus Companion. Windows and macOS. No subscription.
 
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
 
-**[Get the Stream Deck Mega Pack · $5 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629)** · [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
+**[Buy on itch.io · $5+](https://srdjankotarlic.itch.io/stream-deck-plugin-pack)** · [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
 
 ![Stream Deck Mega Pack: everything for $5](images/mega-inside.png)
 
@@ -49,11 +49,11 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 
 ## Buy and download
 
-1. **[Pay $5 once on GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629)** with a personal GitHub account.
-2. After payment verification you get a read-only invitation to the private download repository. Accept it at [github.com/notifications](https://github.com/notifications).
-3. Download all 14 ZIPs from its latest release and check them against `SHA256SUMS.txt`.
+Choose one store. The pack includes nine plugins and five icon packs.
 
-No GitHub account? [Buy the same Mega Pack on Gumroad for $5](https://kotagimna.gumroad.com/l/stream-deck-mega-pack) and download all 14 files right after payment.
+- **[itch.io · $5 minimum](https://srdjankotarlic.itch.io/stream-deck-plugin-pack)** — Keep the receipt link. Select individual downloads. Extract ZIP files before installation. No GitHub account needed.
+- **[Gumroad · $5](https://kotagimna.gumroad.com/l/stream-deck-mega-pack)** — Choose **View content** and expand **Stream Deck icon packs (5)** or **Stream Deck plugins (9)**. Each folder has its own **Download all** option.
+- **[GitHub Sponsors · $5 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=693629)** — Use a personal GitHub account. After payment verification, accept the read-only invitation in [notifications](https://github.com/notifications). The private release has 14 ZIPs and `SHA256SUMS.txt`.
 
 
 ## Try it free first
