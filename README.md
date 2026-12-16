@@ -27,7 +27,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 | **On Air Control: Resolume** | Neon Stream Deck icons for Resolume Arena VJs | 120 keys, 60 animated | 20 keys |
 | **North Pole Control** | Christmas Stream Deck icons for holiday streams | 120 keys, 60 animated | 20 keys |
 
-That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream Deck keys for $5.
+That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream Deck keys for $6.
 
 ## Stream Deck plug-ins for OBS, vMix, Resolume and DaVinci Resolve
 
@@ -88,7 +88,7 @@ Both. Only Porcelain and Meridian are Mac-only.
 
 ## More tools for live production
 
-[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds) · [StageDeck](https://github.com/srdjankotarlic/stagedeck) ($2 PowerPoint and PDF cue desk, Stream Deck XL ready)
+[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds) · [StageDeck](https://github.com/srdjankotarlic/stagedeck) ($3 PowerPoint and PDF cue desk, Stream Deck XL ready)
 
 ---
 
