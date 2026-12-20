@@ -1,6 +1,6 @@
-# Stream Deck Mega Pack: OBS, vMix, Resolume, DaVinci Resolve, ATEM and Mac plug-ins + icon packs
+# Stream Deck Mega Pack: OBS, vMix, Resolume, DaVinci Resolve, Mac plug-ins and ATEM icons
 
-**Every Stream Deck plug-in and icon pack I make, in one purchase for US$6 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve, Blackmagic ATEM and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL, Stream Deck + or Bitfocus Companion. Windows and macOS. No subscription.
+**Every Stream Deck plug-in and icon pack I make, in one purchase for US$6 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL or Stream Deck +. For ATEM and Bitfocus Companion you get icons for your existing controls. Windows and macOS. No subscription.
 
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
 
@@ -49,10 +49,9 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 
 ## Buy and download
 
-Choose one store. The pack includes nine plugins and five icon packs.
+The pack includes nine plugins and five icon packs.
 
 - **[itch.io · $6 minimum](https://srdjankotarlic.itch.io/stream-deck-plugin-pack)** — Keep the receipt link. Select individual downloads. Extract ZIP files before installation. No GitHub account needed.
-- **[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** — Use a personal GitHub account. After payment verification, accept the read-only invitation in [notifications](https://github.com/notifications). The private release has 14 ZIPs and `SHA256SUMS.txt`.
 
 
 ## Try it free first
