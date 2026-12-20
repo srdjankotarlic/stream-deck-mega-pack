@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you spot the bad frame? | DaVinci Resolve editing exercise</title>
+<meta name="description" content="The score changes for a single frame. Play the clip once, then step through it and flag the error. Free 24 fps practice clip for DaVinci Resolve.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/stream-deck-mega-pack/davinci-resolve/frame-check/">
+<link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/stream-deck-mega-pack/davinci-resolve/frame-check/de.html"><link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/stream-deck-mega-pack/davinci-resolve/frame-check/">
+<meta property="og:image" content="https://srdjankotarlic.github.io/stream-deck-mega-pack/davinci-resolve/frame-check/preview.jpg"><meta property="og:title" content="Can you spot the bad frame?">
+<link rel="stylesheet" href="check.css"><script defer src="check.js"></script>
+</head>
+<body><main>
+<header><b>PEACH CUT <span>/</span> QC 01</b><a hreflang="de" href="de.html">Deutsch</a></header>
+<h1>Can you spot the bad frame?</h1><p class="sub">The score changes for a single frame. Play the clip once, then step through it and flag the error.</p>
+<section aria-label="Practice monitor">
+<video controls playsinline muted preload="metadata" poster="preview.jpg" src="one-frame-check.mp4" aria-label="Animated football score, OSL versus HEL. Each frame is numbered."></video>
+<div id="deck" hidden>
+<input type="range" min="0" max="191" step="1" value="0" aria-label="Frame">
+<div class="bar"><button id="back" aria-label="Previous frame">−1</button>
+<button id="play" data-play="Play" data-pause="Pause">Play</button>
+<button id="next" aria-label="Next frame">+1</button>
+<button id="check">Check <span>000</span></button></div>
+<p role="status" aria-live="polite">Space to play or pause. Use ← and → for single frames.</p>
+</div>
+</section>
+<div class="spec"><a href="one-frame-check.mp4" download>↓ Download the practice clip</a><small>1080p · 24 fps · 8 s · 3.3 MB</small></div>
+<article><h2>Try the same check in DaVinci Resolve</h2>
+<p>Drop the original MP4 onto a blank 24 fps timeline. On the Edit page, click the timeline. Press <kbd>K</kbd> to stop and use the left and right arrows to step. Press <kbd>M</kbd> to add a marker. Check the frames on either side.</p>
+<details><summary>Reveal the frame number</summary><p>F 083 shows 2–8. F 082 and F 084 both show 2–1. At 24 fps the error is 00:00:03:11 from the clip start. Use the number on the picture if your timeline starts at a different timecode.</p></details>
+<h2>Using a Stream Deck?</h2>
+<p>On a spare profile, put Previous Frame and Next Frame on either side of Add Marker. Keep Resolve in front and check your keyboard mapping first. All three keys are in Peach Cut Lite. The browser exercise runs independently.</p>
+<p><a href="https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/download/free-v1.0/peach-cut-lite-0.2.2.zip">Free Peach Cut Lite ZIP</a></p>
+<p>If you also cut, grade or mix from the deck, the paid pack includes the full set of 120 Peach Cut actions.</p>
+<a href="https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github_pages&amp;utm_medium=practice&amp;utm_campaign=peach_qc_en">See the Stream Deck Mega Pack on itch.io ↗</a></article>
+<footer>Srdjan Kotarlic · <a href="../">Peach Cut</a> · Independent exercise. No affiliation with Blackmagic Design or Elgato.</footer>
+</main></body></html>
