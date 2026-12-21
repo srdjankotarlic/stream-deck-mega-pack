@@ -4,7 +4,9 @@
 
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
 
-**[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** · or [itch.io](https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github&utm_medium=referral&utm_campaign=stream_deck_plugin_pack&utm_content=readme)
+1. **[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** — use your personal GitHub account. Your download invitation may take some time to arrive.
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github&utm_medium=referral&utm_campaign=stream_deck_plugin_pack&utm_content=readme)** — get your files as soon as payment is confirmed. No GitHub account or invitation needed.
+3. [Gumroad](https://kotagimna.gumroad.com/l/stream-deck-mega-pack) — another option if neither checkout works for you.
 
 [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
 
@@ -53,8 +55,11 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 
 The pack includes nine plugins and five icon packs.
 
-1. **[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** — use a personal GitHub account. Accept the private repository invitation, then [open your downloads](https://github.com/protimer-downloads/stream-deck-mega-pack-downloads/releases/latest).
-2. **[itch.io](https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github&utm_medium=referral&utm_campaign=stream_deck_plugin_pack&utm_content=install)** — no GitHub account needed. Use the download link in your receipt.
+Choose one option. If you already paid, use your original purchase link or invitation.
+
+1. **[GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** — wait for the invitation and accept it with the personal account you used to pay. Then [open your downloads](https://github.com/protimer-downloads/stream-deck-mega-pack-downloads/releases/latest).
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github&utm_medium=referral&utm_campaign=stream_deck_plugin_pack&utm_content=install)** — download on the confirmation page immediately after payment or use the link in your receipt.
+3. [Gumroad](https://kotagimna.gumroad.com/l/stream-deck-mega-pack) — if you use this alternative, keep the download link in your receipt.
 
 Save the ZIPs and extract each one before installing. A single purchase covers all 14 downloads.
 
