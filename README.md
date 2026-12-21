@@ -4,7 +4,9 @@
 
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
 
-**[Buy on itch.io · $6+](https://srdjankotarlic.itch.io/stream-deck-plugin-pack)** · [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
+**[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** · or [itch.io](https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github&utm_medium=referral&utm_campaign=stream_deck_plugin_pack&utm_content=readme)
+
+[Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
 
 ![Stream Deck Mega Pack: everything for $6](images/mega-inside.png)
 
@@ -51,7 +53,10 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 
 The pack includes nine plugins and five icon packs.
 
-- **[itch.io · $6 minimum](https://srdjankotarlic.itch.io/stream-deck-plugin-pack)** — Keep the receipt link. Select individual downloads. Extract ZIP files before installation. No GitHub account needed.
+1. **[GitHub Sponsors · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=696401)** — use a personal GitHub account. Accept the private repository invitation, then [open your downloads](https://github.com/protimer-downloads/stream-deck-mega-pack-downloads/releases/latest).
+2. **[itch.io](https://srdjankotarlic.itch.io/stream-deck-plugin-pack?utm_source=github&utm_medium=referral&utm_campaign=stream_deck_plugin_pack&utm_content=install)** — no GitHub account needed. Use the download link in your receipt.
+
+Save the ZIPs and extract each one before installing. A single purchase covers all 14 downloads.
 
 
 ## Try it free first
@@ -87,7 +92,7 @@ Both. Only Porcelain and Meridian are Mac-only.
 
 ## More tools for live production
 
-[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds) · [StageDeck](https://github.com/srdjankotarlic/stagedeck) ($3 PowerPoint and PDF cue desk, Stream Deck XL ready)
+[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds) · [StageDeck](https://github.com/srdjankotarlic/stagedeck) (PowerPoint and PDF cue desk with Stream Deck XL support)
 
 ---
 
