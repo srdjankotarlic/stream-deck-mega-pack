@@ -95,6 +95,10 @@ No. $6 once, no renewals.
 ### Windows or Mac?
 Both. Only Porcelain and Meridian are Mac-only.
 
+## More keys for your Mac
+
+[Materials](https://github.com/srdjankotarlic/stream-deck-materials) is a separate set of five Stream Deck plugins for macOS with 729 functions: window tiling, file conversion, sound, screenshots, live gauges, timers and developer tools. $10 once, and [20 window keys are free](https://github.com/srdjankotarlic/stream-deck-materials/releases/latest).
+
 ## More tools for live production
 
 [PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) (PowerPoint and PDF slides in OBS) · [ProTimer](https://github.com/srdjankotarlic/protimer) (stage timer) · [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) (news tickers and lower thirds) · [StageDeck](https://github.com/srdjankotarlic/stagedeck) (PowerPoint and PDF cue desk with Stream Deck XL support)
