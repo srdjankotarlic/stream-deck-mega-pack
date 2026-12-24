@@ -1,3 +1,5 @@
+<p align="center"><img src="images/icon.png" width="160" alt="Stream Deck Mega Pack logo"></p>
+
 # Stream Deck Mega Pack: OBS, vMix, Resolume, DaVinci Resolve, Mac plug-ins and ATEM icons
 
 **Every Stream Deck plug-in and icon pack I make, in one purchase for US$6 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL or Stream Deck +. For ATEM and Bitfocus Companion you get icons for your existing controls. Windows and macOS. No subscription.
@@ -10,9 +12,9 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 [Free versions](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-mega-pack/) · [FAQ](#faq)
 
-![Stream Deck Mega Pack: everything for $6](images/mega-inside.png)
+![Stream Deck XL on a desk with Mega Pack keys for OBS Studio](images/stream-deck-mega-pack.jpg)
 
-![Stream Deck keys from Cipher OBS, Relay vMix, Prism Resolume, Peach Cut and Orbit Desk](images/mega-keys.png)
+![Stream Deck Mega Pack: everything for $6](images/mega-inside.png)
 
 ## What's in the Mega Pack
 
@@ -39,8 +41,10 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 | --- | --- |
 | ![Cipher OBS Stream Deck plugin for OBS Studio](images/cipher-obs.png) | ![Relay vMix Stream Deck plugin for vMix](images/relay-vmix.png) |
 | ![Prism Resolume Stream Deck plugin for Resolume Arena](images/prism-resolume.png) | ![Peach Cut Stream Deck plugin for DaVinci Resolve](images/peach-cut.png) |
-| ![Orbit Desk Stream Deck app launcher](images/orbit-desk.png) | ![Broadcast Desk OBS Stream Deck plugin](images/broadcast-desk.png) |
-| ![Aurora Live OBS Stream Deck plugin](images/aurora-live.png) | ![Porcelain Mac Stream Deck plugin](images/porcelain.png) |
+| ![Broadcast Desk OBS Stream Deck plugin](images/broadcast-desk.png) | ![Aurora Live OBS Stream Deck plugin](images/aurora-live.png) |
+| ![Porcelain Mac Stream Deck plugin](images/porcelain.png) | ![Meridian Mac Stream Deck plugin](images/meridian.png) |
+
+![Orbit Desk Stream Deck app launcher](images/orbit-desk.png)
 
 ## Stream Deck icon packs for OBS, vMix, ATEM, Resolume and Christmas
 
@@ -49,7 +53,11 @@ That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream D
 | ![On Air Control OBS Stream Deck icons](images/on-air-obs.png) | ![On Air Control vMix Stream Deck icons](images/on-air-vmix.png) |
 | ![On Air Control ATEM Stream Deck icons](images/on-air-atem.png) | ![On Air Control Resolume Stream Deck icons](images/on-air-resolume.png) |
 
+![North Pole Control Christmas Stream Deck icons](images/north-pole.png)
+
 ![Animated OBS go-live key](images/oa-obs.gif) ![Animated vMix program key](images/oa-vmix.gif) ![Animated ATEM program key](images/oa-atem.gif) ![Animated Resolume key](images/oa-resolume.gif) ![Animated Christmas Santa key](images/np-santa.gif)
+
+![Stream Deck keys from Cipher OBS, Relay vMix, Prism Resolume, Peach Cut and Orbit Desk](images/mega-keys.png)
 
 ## Buy and download
 
