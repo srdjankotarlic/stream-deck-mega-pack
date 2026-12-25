@@ -105,7 +105,10 @@ Both. Only Porcelain and Meridian are Mac-only.
 
 ## More keys for your Mac
 
-[Materials](https://github.com/srdjankotarlic/stream-deck-materials) is a separate set of five Stream Deck plugins for macOS with 729 functions: window tiling, file conversion, sound, screenshots, live gauges, timers and developer tools. $10 once, and [20 window keys are free](https://github.com/srdjankotarlic/stream-deck-materials/releases/latest).
+- [Stream Deck Mac Toolkit](https://github.com/srdjankotarlic/stream-deck-materials): five plugins for macOS with 729 functions, $8 once. [20 window keys are free](https://github.com/srdjankotarlic/stream-deck-materials/releases/latest).
+- [Stream Deck Mac Control](https://github.com/srdjankotarlic/stream-deck-mac-control): 127 Mac functions with ready pages, $7 once.
+- [Stream Deck Werewolf](https://github.com/srdjankotarlic/stream-deck-werewolf): horror and game night keys, 111 Mac functions, $5 once.
+- [Stream Deck Live Icons](https://github.com/srdjankotarlic/stream-deck-live-icons): 176 icons for OBS, Twitch and VTubers, $4.99 once.
 
 ## More tools for live production
 
