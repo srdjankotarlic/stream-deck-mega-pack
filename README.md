@@ -16,15 +16,31 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 ![Stream Deck Mega Pack: everything for $6](images/mega-inside.png)
 
+## New in version 2.0
+
+27 December 2026. All nine plug-ins are updated, free for everyone who bought the pack.
+
+- **445 new functions.** Orbit Desk has 132 of them for Windows and Mac: windows, apps, typing, mouse, sound, clipboard, timers and system readings.
+- **Ready profiles** for all nine plug-ins, for Stream Deck, Mini, XL, + and Neo.
+- **Presets** in the keys: pick a ready setting from a list.
+- **Keys that show the program:** scene and clip pictures, red and green tally, levels and times.
+- **Fixes in every plug-in.** Existing keys keep their place and settings.
+
+Cipher OBS, Broadcast Desk and Aurora Live were tested with OBS Studio 33, Prism with Resolume Arena 7.28, Peach Cut and Orbit Desk on Windows and macOS. Relay vMix was checked against the official function list and a simulation of its Web API, and has not run on a computer with vMix yet.
+
+Bought it already? Get the new files from [your GitHub downloads](https://github.com/protimer-downloads/stream-deck-mega-pack-downloads/releases/latest), itch.io or Gumroad.
+
+![Ready Stream Deck profile pages from Orbit Desk and Peach Cut](images/stream-deck-profiles.png)
+
 ## What's in the Mega Pack
 
 | Product | What it does | Premium in the pack | Free version |
 | --- | --- | --- | --- |
-| **Cipher OBS** | Stream Deck plugin for OBS Studio: preview/program scenes, stream, record, mute, sources, replays, virtual camera (OBS WebSocket 5) | 120 key presets, 60 animated | 20 keys |
-| **Relay vMix** | Stream Deck plugin for vMix: preview/program inputs, cut and fade, overlays 1-4, input and master audio, streaming and recording (vMix Web API) | 120 key presets, 60 animated | 20 keys |
-| **Prism Resolume** | Stream Deck plugin for Resolume Arena and Avenue: trigger clips and columns, select and clear layers, save the composition (REST API) | 120 key presets, 60 animated | 20 keys |
-| **Peach Cut** | Stream Deck plugin for DaVinci Resolve: playback, marks, blade, ripple delete, edits, color nodes, Fairlight and render queue | 120 key presets, 60 animated | 20 keys |
-| **Orbit Desk** | Stream Deck app launcher for Windows and Mac: apps, folders, websites, shortcuts, windows and media keys | 120 key presets, 60 animated | 20 keys |
+| **Cipher OBS** | Stream Deck plugin for OBS Studio: preview/program scenes, stream, record, mute, sources, replays, virtual camera (OBS WebSocket 5) | 166 functions, ready profiles | 20 keys |
+| **Relay vMix** | Stream Deck plugin for vMix: preview/program inputs, cut and fade, overlays 1-4, input and master audio, streaming and recording (vMix Web API) | 207 functions, ready profiles | 20 keys |
+| **Prism Resolume** | Stream Deck plugin for Resolume Arena and Avenue: trigger clips and columns, select and clear layers, save the composition (REST API) | 175 functions, ready profiles | 20 keys |
+| **Peach Cut** | Stream Deck plugin for DaVinci Resolve: playback, marks, blade, ripple delete, edits, color nodes, Fairlight and render queue | 245 functions, ready profiles | 20 keys |
+| **Orbit Desk** | Stream Deck app launcher for Windows and Mac: apps, folders, websites, shortcuts, windows and media keys | 252 functions, ready profiles | 20 keys |
 | **Broadcast Desk + Aurora Live** | Two OBS control plug-ins with dial support for Stream Deck + and XL layouts | Both styles, 57 actions each | Broadcast Desk |
 | **Porcelain + Meridian** | Mac control plug-ins: windows, desktops, apps, Shortcuts, music, timers and live system gauges | Both styles, 64 actions each | Porcelain |
 | **On Air Control: OBS** | Broadcast-glass Stream Deck icons for OBS Studio streamers | 120 keys, 60 animated | 20 keys |
@@ -33,7 +49,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 | **On Air Control: Resolume** | Neon Stream Deck icons for Resolume Arena VJs | 120 keys, 60 animated | 20 keys |
 | **North Pole Control** | Christmas Stream Deck icons for holiday streams | 120 keys, 60 animated | 20 keys |
 
-That is 5 Premium plug-ins, 2 plug-in duos and 5 icon packs: over 1,200 Stream Deck keys for $6.
+That is 5 Premium plug-ins with 1,045 functions, 2 plug-in duos and 5 icon packs: over 1,200 Stream Deck keys for $6.
 
 ## Stream Deck plug-ins for OBS, vMix, Resolume and DaVinci Resolve
 
@@ -78,7 +94,7 @@ The [latest release](../../releases/latest) has every free version: the five 20-
 
 ## Requirements
 
-- Stream Deck app 6.5+ (Stream Deck 7.1+ for the five Premium plug-ins), Windows 10+ or macOS 13+.
+- Stream Deck app 6.9+, Windows 10+ or macOS 13+.
 - Cipher OBS, Broadcast Desk and Aurora Live: OBS Studio 28+ with the WebSocket server enabled.
 - Relay vMix: vMix with the Web API. Prism Resolume: Resolume Arena or Avenue with the REST webserver. Peach Cut: DaVinci Resolve.
 - Porcelain and Meridian are Mac only (macOS 13+). Dial features need a Stream Deck +.
