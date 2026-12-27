@@ -26,7 +26,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 - **Keys that show the program:** scene and clip pictures, red and green tally, levels and times.
 - **Fixes in every plug-in.** Existing keys keep their place and settings.
 
-Cipher OBS, Broadcast Desk and Aurora Live were tested with OBS Studio 33, Prism with Resolume Arena 7.28, Peach Cut and Orbit Desk on Windows and macOS. Relay vMix was checked against the official function list and a simulation of its Web API, and has not run on a computer with vMix yet.
+Cipher OBS, Broadcast Desk and Aurora Live were tested with OBS Studio 33, and Prism with Resolume Arena 7.28. Orbit Desk and the key presses of Peach Cut were tested on Windows and macOS. The shortcuts and menus of Peach Cut were compared with the tables in DaVinci Resolve 21; its commands have not been run one by one inside Resolve. Relay vMix was checked against the official function list and a simulation of its Web API, and has not run on a computer with vMix yet.
 
 Bought it already? Get the new files from [your GitHub downloads](https://github.com/protimer-downloads/stream-deck-mega-pack-downloads/releases/latest), itch.io or Gumroad.
 
