@@ -2,7 +2,7 @@
 
 # Stream Deck Mega Pack: OBS, vMix, Resolume, DaVinci Resolve, Mac plug-ins and ATEM icons
 
-**Every Stream Deck plug-in and icon pack I make, in one purchase for US$6 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL or Stream Deck +. For ATEM and Bitfocus Companion you get icons for your existing controls. Windows and macOS. No subscription.
+**Nine Stream Deck plug-ins and five icon packs for US$6 once.** Control OBS Studio, vMix, Resolume Arena, DaVinci Resolve and your Mac or PC desktop from an Elgato Stream Deck, Stream Deck XL or Stream Deck +. For ATEM and Bitfocus Companion you get icons for your existing controls. Windows and macOS. No subscription.
 
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
 
@@ -14,7 +14,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 ![Stream Deck XL on a desk with Mega Pack keys for OBS Studio](images/stream-deck-mega-pack.jpg)
 
-![Stream Deck Mega Pack: everything for $6](images/mega-inside.png)
+![Stream Deck Mega Pack contents](images/mega-inside.png)
 
 ## New in version 2.0
 
@@ -33,6 +33,8 @@ Bought it already? Get the new files from [your GitHub downloads](https://github
 ![Ready Stream Deck profile pages from Orbit Desk and Peach Cut](images/stream-deck-profiles.png)
 
 ## What's in the Mega Pack
+
+[Choose by workflow and try a free plugin](https://srdjankotarlic.github.io/guides/stream-deck-plugins/) or [compare the icon sets](https://srdjankotarlic.github.io/stream-deck-icon-packs/). Mac Toolkit, Mac Control, Werewolf and Live Icons are separate products.
 
 | Product | What it does | Premium in the pack | Free version |
 | --- | --- | --- | --- |
